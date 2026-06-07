@@ -1,0 +1,3 @@
+command = yolo predict model="model/YOLO11n.pt" source="test/*.jpg"
+
+output = runs/detect/predict
